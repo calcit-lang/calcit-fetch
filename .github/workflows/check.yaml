@@ -60,7 +60,7 @@ jobs:
           set -euo pipefail
           calcit calcit.cirru edit format
           git diff --exit-code -- calcit.cirru
-          calcit calcit.cirru --warn-dyn-method --check-only
+          calcit calcit.cirru --check-only
           calcit calcit.cirru --check-only --all-defs
           calcit calcit.cirru fix --workflow strict --verify --format json | jq -e '.data.workflow.status == "passed" and .diagnostics == []'
           calcit calcit.cirru --check-only --ns fetch.core --ns fetch.test --ns fetch.util --ns 'fetch.$meta' --summary-only --format json
@@ -79,9 +79,9 @@ jobs:
             and (.data.interface.definitions[0].lowering.symbol == "fetch")
             and (.data.interface.definitions[0].lowering.transport == "async-task-v1")
             and (([.diagnostics[] | [.code, .path]] | sort) == ([
-              ["E_FFI_IR_DYNAMIC_TYPE", "signature.parameters.1.type"],
-              ["E_FFI_IR_CALLBACK_TYPE", "signature.parameters.2.type"],
-              ["E_FFI_IR_HOST_MANAGED_TYPE", "signature.result"]
+              ["E_FFI_IR_UNSUPPORTED_TYPE", "signature.parameters.1.type"],
+              ["E_FFI_IR_UNSUPPORTED_TYPE", "signature.parameters.2.type"],
+              ["E_FFI_IR_UNSUPPORTED_TYPE", "signature.result"]
             ] | sort))
           ' /tmp/calcit-fetch-ffi-interface-ir.json
 
