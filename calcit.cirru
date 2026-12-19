@@ -83,7 +83,7 @@
               :headers $ :headers options
               :query $ .map (:query options)
                 fn (param)
-                  hint-fn $ Fn QueryParam $ -> (Tuple RequestKey String)
+                  fn-type $ Fn QueryParam $ -> (Tuple RequestKey String)
                   [] (:key param) (:value param)
               :body $ :body options
               :timeout-ms $ :timeout-ms options
