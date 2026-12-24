@@ -2,7 +2,7 @@
 
 > Fetch client for Calcit
 
-[Browse `calcit.cirru` online in Calcit Viewer](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-fetch)
+<a href="https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-fetch" target="_blank" rel="noopener noreferrer">Browse <code>calcit.cirru</code> online in Calcit Viewer</a>
 
 ### 使用者影响
 
