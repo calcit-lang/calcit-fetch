@@ -3,7 +3,7 @@
   :about "|Machine-generated snapshot. Do not edit directly — changes will be overwritten. Use `calcit query` to inspect and `calcit edit`/`calcit tree` to modify. Run `calcit docs agents --contract` before mutations; use `--full` for first orientation or changed contract digest. Manual edits must follow format and schema conventions, then run `calcit edit format`."
   :package |fetch
   :entries $ {} $ :default
-    {} (:init-fn 'fetch.test/main!) (:mode :native) (:reload-fn 'fetch.test/reload!) (:target :native)
+    {} (:init-fn 'fetch.test/main!) (:reload-fn 'fetch.test/reload!) (:target :native)
       :modules $ []
   :files $ {}
     'fetch.core $ %{} 'FileEntry
